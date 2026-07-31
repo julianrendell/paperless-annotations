@@ -4,6 +4,9 @@ from datetime import date, datetime
 from typing import Any, Dict, List, Optional, Generator
 import requests
 from pydantic import BaseModel, Field
+from core.settings import (
+    VERIFY_SSL,
+)
 
 logger = logging.getLogger(__name__)
 
@@ -85,6 +88,7 @@ class PaperlessAPI:
         self.base_url = base_url.rstrip("/")
         self.timeout = timeout
         self.session = requests.Session()
+        self.session.verify = VERIFY_SSL
         if not api_token:
             raise PaperlessAPIError("paperless api_token is required")
         # Paperless-ngx uses `Token <token>` authorization header
