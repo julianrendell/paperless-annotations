@@ -112,6 +112,7 @@ Or use the web-based initializer at `http://<your-server-address>:8000/initializ
 - `UPDATE_INTERVAL_MINS` - Interval (minutes) for automatic link updates (default: `60`)
 - `CUSTOM_FIELD_NAME` - Name of the custom field in Paperless-ngx used to store document links (Default: `Annotations`)
 - `ANNO_STORAGE` - Annotation storage backend: `paperless_notes` or `database` (default: `paperless_notes`)
+- `VERIFY_SSL` - disable SSL verification for connections to your Paperless-ngx instance. Work-around for installations with self-signed certificates.
 
 
 ## Auto-update document links
