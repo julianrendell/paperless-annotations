@@ -192,6 +192,7 @@ ENABLE_AUTO_UPDATE_LINKS = _is_true(os.environ.get("ENABLE_AUTO_UPDATE_LINKS", "
 UPDATE_INTERVAL_MINS = int(os.environ.get("UPDATE_INTERVAL_MINS", "60"))
 ANNO_SERIALIZER = os.environ.get("ANNO_SERIALIZER", "85gj")
 ANNO_STORAGE = os.environ.get("ANNO_STORAGE", "paperless_notes").lower()
+VERIFY_SSL = _is_true(os.environ.get("VERIFY_SSL", "true"))
 
 with open(BASE_DIR / "pyproject.toml", "rb") as f:
     VERSION = tomllib.load(f)["project"]["version"]
