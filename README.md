@@ -19,6 +19,14 @@ Paperless Annotations addresses this by allowing highlights, text, and drawings 
 - [uv](https://github.com/astral-sh/uv) package manager
 - [npm](https://www.npmjs.com/) to install EmbedPDF
 
+## Usage
+
+Once setup, go to `<your paperless annotations url>/view/<your paperless document id>`.
+
+e.g. if the link to your document in paperless is `http://my-paperless/view/93` then to annotate it, go to `http://my-paperless-annotations/view/93`.
+
+If you've enabled `ENABLE_AUTO_UPDATE_LINKS`, links will be added to each document in your paperless archive (after `UPDATE_INTERVAL_MINS`.)
+
 ## Setup
 
 
